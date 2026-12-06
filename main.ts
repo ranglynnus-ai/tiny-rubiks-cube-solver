@@ -28,7 +28,7 @@ import { initTables, solve } from './twophase.mjs';
 const I = process.env.MAKEFUN_INPUT_DIR ?? '/input';
 const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // Node budget per stage-2 attempt, per cube.
-const ATTEMPT_NODES = 5000000;
+const ATTEMPT_NODES = 10000000;
 
 /** The inverse cube: cp/co/ep/eo inverted (verified: C * C^-1 is solved). */
 function inverseCube(c) {
